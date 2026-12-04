@@ -10,3 +10,5 @@ sqlmodel>=0.0.18
 asyncpg>=0.29.0
 pgvector>=0.3.0
 greenlet>=3.0.0
+python-multipart>=0.0.9
+sqlalchemy[asyncio]>=2.0.14
